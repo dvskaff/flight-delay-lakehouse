@@ -19,7 +19,7 @@ published month, loads only what is new, enforces data quality, and rebuilds the
 Rewritten automatically after every run.
 
 <!-- RESULTS:START -->
-_BTS on-time data 2024-10 to 2026-09 · 14,082,099 flights in silver · last run 2026-11-23 21:49 UTC_
+_BTS on-time data 2024-10 to 2026-09 · 14,082,099 flights in silver · last run 2026-11-30 22:58 UTC_
 
 | Last 12 months | Value |
 |---|---|
@@ -30,7 +30,7 @@ _BTS on-time data 2024-10 to 2026-09 · 14,082,099 flights in silver · last run
 | Share of delay minutes from late-arriving aircraft | 40% |
 | Next flight departs late after the plane arrived 60+ min late | 86% |
 
-**Lake:** 14 Delta tables · silver 24 files, 637 MB, 12 recent versions in the log · CHECK constraints: key_present, origin_not_dest, positive_distance, valid_schedule_time · months loaded this run: 2026-09
+**Lake:** 14 Delta tables · silver 24 files, 637 MB, 12 recent versions in the log · CHECK constraints: key_present, origin_not_dest, positive_distance, valid_schedule_time · months loaded this run: none (no new BTS month)
 <!-- RESULTS:END -->
 
 ## Query it yourself
