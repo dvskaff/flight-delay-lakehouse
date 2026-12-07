@@ -19,7 +19,7 @@ published month, loads only what is new, enforces data quality, and rebuilds the
 Rewritten automatically after every run.
 
 <!-- RESULTS:START -->
-_BTS on-time data 2024-10 to 2026-09 · 14,082,099 flights in silver · last run 2026-11-30 22:58 UTC_
+_BTS on-time data 2024-10 to 2026-09 · 14,082,099 flights in silver · last run 2026-12-07 23:10 UTC_
 
 | Last 12 months | Value |
 |---|---|
