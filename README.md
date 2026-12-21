@@ -19,18 +19,18 @@ published month, loads only what is new, enforces data quality, and rebuilds the
 Rewritten automatically after every run.
 
 <!-- RESULTS:START -->
-_BTS on-time data 2024-10 to 2026-09 · 14,082,099 flights in silver · last run 2026-12-07 23:10 UTC_
+_BTS on-time data 2024-11 to 2026-10 · 14,089,639 flights in silver · last run 2026-12-21 19:24 UTC_
 
 | Last 12 months | Value |
 |---|---|
-| Flights | 7,057,696 |
-| On-time arrivals (< 15 min late) | 76.8% (-2.5 pts vs. prior 12 months) |
+| Flights | 7,074,889 |
+| On-time arrivals (< 15 min late) | 76.8% (-1.9 pts vs. prior 12 months) |
 | Cancelled | 1.9% |
-| Most / least punctual carrier | Envoy Air 80.7% · Spirit Airlines 69.7% |
+| Most / least punctual carrier | Envoy Air 81.1% · Spirit Airlines 67.4% |
 | Share of delay minutes from late-arriving aircraft | 40% |
 | Next flight departs late after the plane arrived 60+ min late | 86% |
 
-**Lake:** 14 Delta tables · silver 24 files, 637 MB, 12 recent versions in the log · CHECK constraints: key_present, origin_not_dest, positive_distance, valid_schedule_time · months loaded this run: none (no new BTS month)
+**Lake:** 14 Delta tables · silver 24 files, 637 MB, 12 recent versions in the log · CHECK constraints: key_present, origin_not_dest, positive_distance, valid_schedule_time · months loaded this run: 2026-10
 <!-- RESULTS:END -->
 
 ## Query it yourself
